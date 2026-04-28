@@ -1,0 +1,11 @@
+{
+    "port": 8888,
+    "maxConnections": 100,
+    "enableOfflineMsg": true,
+    "enableStatistics": true,
+    "enableHeartbeat": true,
+    "corePoolSize": 10,
+    "maxPoolSize": 50,
+    "heartbeatInterval": 30000,
+    "heartbeatTimeout": 60000
+}

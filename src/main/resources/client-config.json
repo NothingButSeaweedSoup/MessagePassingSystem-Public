@@ -1,0 +1,8 @@
+{
+    "serverIp": "localhost",
+    "serverPort": 8888,
+    "autoReconnect": true,
+    "reconnectInterval": 5000,
+    "maxReconnectTimes": 5,
+    "enableHeartbeat": true
+}
